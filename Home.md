@@ -1,7 +1,7 @@
 <h1>BehaviorTreeの使用方法</h1>
 
 <p>インストール</p>
-<p>package => </p>
+<a href = "">package</a>
 
 <hr>
 
