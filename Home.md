@@ -1,7 +1,7 @@
 <h1>BehaviorTreeの使用方法</h1>
 
 <p>インストール</p>
-<a href = "[/raw/master/UnityPackages/](https://github.com/dsuz/unity-game-dev1-3d-2021/raw/master/UnityPackages/GameDev1-3-1.unitypackage)">package</a>
+<p>package => AAAA </p>
 
 <hr>
 
