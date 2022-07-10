@@ -47,6 +47,7 @@
 <h2>BehaviorTreeUserの設定</h2>
 
 <p>BehaviorTreeUserコンポーネントを使用Objectにアタッチする</p>
+<p>Run Update の指定。　TrueであればUpdateで呼ばれます。</p>
 <p>Offsetの指定。NullであればアタッチされたゲームオブジェクトのTransformを指定します。</p>
 <p>Limit Conditional Count の指定。 特殊行動がある際に何個あるのかの最大数を指定します。</p>
 <p>Tree Data List の指定。 作成したTreeDataBaseをアサインします。</p>
