@@ -1,7 +1,9 @@
 <h1>BehaviorTreeの使用方法</h1>
 
 <p>インストール</p>
-<p>package => AAAA </p>
+<p>package => 
+<a href = "https://github.com/SasakiHayato/BehaviorTreeNode/releases/tag/test">Behavior Tree</a> 
+</p>
 
 <hr>
 
