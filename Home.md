@@ -1,4 +1,4 @@
-<h1>BehaviorTreeの使用方法</h1>
+<h1>使用方法</h1>
 
 <p>試作段階です。</p>
 
@@ -9,14 +9,14 @@
 
 <hr>
 
-<h2>BehaviorTreeの行動データの作成<h2>
+<h2>行動データの作成<h2>
 
 <p>Create => Tree Data Base を選択</p>
 <p>AI行動用のScriptableObjectが生成されます。</p>
 
 ***
 
-<h2>BehaviorTreeの行動データの組み込み<h2>
+<h2>行動データの組み込み<h2>
 
 <p>MasterConditionにデータがない場合デフォルトのAI行動になります。</p>
 <p>--conditionTypeについて--</p>
@@ -29,7 +29,7 @@
 
 ***
 
-<h2>BehaviorTreeのExecuteデータの作成</h2>
+<h2>Executeデータの作成</h2>
 <p>Create => Behavior Execute から自作データの作成を行うことができます。</p>
 
 <p>--Conditional--</p>
