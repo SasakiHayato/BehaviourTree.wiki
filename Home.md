@@ -4,7 +4,7 @@
 
 <p>インストール</p>
 <p>package => 
-<a href = "https://github.com/SasakiHayato/BehaviorTreeNode/releases/tag/test">Behavior Tree</a> 
+<a href = "https://github.com/SasakiHayato/BehaviorTreeNode/releases/tag/test">Behaviour Tree</a> 
 </p>
 
 <hr>
