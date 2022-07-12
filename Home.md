@@ -1,4 +1,4 @@
-<h1>BehaviorTreeの使用方法</h1>
+<h2>BehaviorTreeの使用方法</h2>
 
 <p>試作段階です。</p>
 
