@@ -9,10 +9,15 @@
 
 <hr>
 
-<h2>行動データの作成<h2>
+<h2>BehaviorTreeUserの設定</h2>
 
-<p>Create => Tree Data Base を選択</p>
-<p>AI行動用のScriptableObjectが生成されます。</p>
+<p>BehaviorTreeUserコンポーネントを使用Objectにアタッチする</p>
+<p>Run Update の指定。　チェックをしている場合Updateで呼ばれます。</p>
+<p>　　　=> チェックをしていない場合BehaviorTreeUserコンポーネントのOnNextから呼ぶことができます。</p>
+<p>Offsetの指定。NullであればアタッチされたゲームオブジェクトのTransformを指定します。</p>
+<p>Limit Conditional Count の指定。 特殊行動がある際に何個あるのかの最大数を指定します。</p>
+<p>Tree Data Base の指定。 AI行動のデータ入れ込みを行います。</p>
+<p>　　　=> 上から順に優先度が付きますが、MasterConditionにデータない場合にそこのTreeDataは後回しにします。</p>
 
 ***
 
@@ -43,18 +48,6 @@
 <p>　　　Setup() => ゲーム開始時に一度だけ呼ばれます。(Start関数)</p>
 <p>　　　Execute() => 作成した行動を行います。行動が終了時Trueを返すようにします。</p>
 <p>　　　Initialize() => 初期化する値を設定します。</p>
-
-***
-
-<h2>BehaviorTreeUserの設定</h2>
-
-<p>BehaviorTreeUserコンポーネントを使用Objectにアタッチする</p>
-<p>Run Update の指定。　チェックをしている場合Updateで呼ばれます。</p>
-<p>　　　=> チェックをしていない場合BehaviorTreeUserコンポーネントのOnNextから呼ぶことができます。</p>
-<p>Offsetの指定。NullであればアタッチされたゲームオブジェクトのTransformを指定します。</p>
-<p>Limit Conditional Count の指定。 特殊行動がある際に何個あるのかの最大数を指定します。</p>
-<p>Tree Data List の指定。 作成したTreeDataBaseをアサインします。</p>
-<p>　　　=> Listの上から順にデータをしらべますが、 MasterConditionにデータが入っていない場合そのデータは調べる順番を後ろに回します。</p>
 
 ***
 
